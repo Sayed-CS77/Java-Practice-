@@ -8,13 +8,13 @@ public class Point {
         this.y = y;
     }
 
-    // public int getX() {
-    // return x;
-    // }
+    public int getX() {
+        return x;
+    }
 
-    // public int getY() {
-    // return y;
-    // }
+    public int getY() {
+        return y;
+    }
 
     public void move(int dx, int dy) {
         x = x + dx;
