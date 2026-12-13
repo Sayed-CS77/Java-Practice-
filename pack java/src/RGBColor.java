@@ -17,15 +17,15 @@ public class RGBColor {
 
     }
 
-    // public int getGreen() {
-    // return green;
+    public int getGreen() {
+        return green;
 
-    // }
+    }
 
-    // public int getBlue() {
-    // return blue;
+    public int getBlue() {
+        return blue;
 
-    // }
+    }
 
     public void invert() {
         red = 255 - red;
