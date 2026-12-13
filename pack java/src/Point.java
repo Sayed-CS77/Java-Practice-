@@ -1,0 +1,32 @@
+public class Point {
+
+    private int x;
+    private int y;
+
+    public Point(int x, int y) {
+        this.x = x;
+        this.y = y;
+    }
+
+    // public int getX() {
+    // return x;
+    // }
+
+    // public int getY() {
+    // return y;
+    // }
+
+    public void move(int dx, int dy) {
+        x = x + dx;
+        y = y + dy;
+
+    }
+
+    public double distanceTo(Point other) {
+        int dx = other.x - this.x;
+        int dy = other.y - this.y;
+
+        return Math.sqrt(dx * dx + dy * dy);
+
+    }
+}
